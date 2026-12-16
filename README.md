@@ -53,5 +53,5 @@ g++ -std=c++17 study.cpp extension_vector.cpp main.cpp -o studyroom
 完成 **A · vector**：将记录容器改为 `std::vector<StudySession>`，用 `push_back` 追加第 4 条记录后再显示与统计，并通过 `vec.data()` 取回底层地址复用 `findById` 查找。
 
 ## GitHub
-仓库地址：https://github.com/noelle-0526/-B
+仓库地址：https://github.com/noelle-0526/-B/tree/202614870308
 本次提交：（请填写本次提交的 commit 信息 / 记录）
